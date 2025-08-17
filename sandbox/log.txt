@@ -1,0 +1,15 @@
+2025-08-17 10:22:30.873951 - คัดลอก file0.txt ไป sandbox\copy\file0.txt
+2025-08-17 10:22:30.874987 - คัดลอก file1.txt ไป sandbox\copy\file1.txt
+2025-08-17 10:22:30.877612 - คัดลอก file2.txt ไป sandbox\copy\file2.txt
+2025-08-17 10:22:30.878796 - คัดลอก file3.txt ไป sandbox\copy\file3.txt
+2025-08-17 10:22:30.879781 - คัดลอก file4.txt ไป sandbox\copy\file4.txt
+2025-08-17 10:22:30.880070 - เปลี่ยนชื่อ file0.txt เป็น renamed_file0.txt
+2025-08-17 10:22:30.880367 - เปลี่ยนชื่อ file1.txt เป็น renamed_file1.txt
+2025-08-17 10:22:30.880647 - เปลี่ยนชื่อ file2.txt เป็น renamed_file2.txt
+2025-08-17 10:22:30.880907 - เปลี่ยนชื่อ file3.txt เป็น renamed_file3.txt
+2025-08-17 10:22:30.881104 - เปลี่ยนชื่อ file4.txt เป็น renamed_file4.txt
+2025-08-17 10:22:30.881412 - ลบไฟล์ renamed_file0.txt
+2025-08-17 10:22:30.881632 - ลบไฟล์ renamed_file1.txt
+2025-08-17 10:22:30.881839 - ลบไฟล์ renamed_file2.txt
+2025-08-17 10:22:30.882081 - ลบไฟล์ renamed_file3.txt
+2025-08-17 10:22:30.882324 - ลบไฟล์ renamed_file4.txt

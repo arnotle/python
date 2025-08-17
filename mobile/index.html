@@ -1,0 +1,32 @@
+<!-- Tt/mobile/index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QR Remote</title>
+  <script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+</head>
+<body>
+  <h2>Mobile Device</h2>
+  <button onclick="registerDevice()">Register Device</button>
+  <div id="status"></div>
+
+  <script>
+    const device_id = 'mobile001'; // เปลี่ยนตามเครื่อง
+    const socket = io('http://localhost:5000');
+
+    socket.on('connect', () => {
+      document.getElementById('status').innerText = 'Connected to server';
+    });
+
+    function registerDevice() {
+      socket.emit('register_device', { device_id: device_id });
+      document.getElementById('status').innerText = 'Device registered';
+    }
+
+    socket.on('command', (data) => {
+      alert("Command received: " + data.command);
+      // สามารถทำ action อื่น ๆ เช่น เปิด URL, เปลี่ยน element บนหน้าเว็บ
+    });
+  </script>
+</body>
+</html>

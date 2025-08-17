@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Remote Control</title>
+  <script src="https://cdn.socket.io/4.7.1/socket.io.min.js"></script>
+</head>
+<body>
+  <h1>Remote Control</h1>
+  <button onclick="sendAction('ON')">เปิด Notepad</button>
+  <button onclick="sendAction('OFF')">ปิด Notepad</button>
+  <button onclick="sendAction('CMD_ON')">เปิด CMD</button>
+  <button onclick="sendAction('CMD_OFF')">ปิด CMD</button>
+
+  <br/><br/>
+  <input type="text" id="folderPath" placeholder="Path เช่น D:\\"/>
+  <button onclick="openFolder()">เปิดโฟลเดอร์</button>
+
+  <script>
+    const socket = io();
+
+    function sendAction(action) {
+      socket.emit("remote_action", {action: action});
+    }
+
+    function openFolder() {
+      const path = document.getElementById("folderPath").value;
+      socket.emit("remote_action", {action: "OPEN_FOLDER", folder: path});
+    }
+  </script>
+</body>
+</html>
